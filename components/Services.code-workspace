@@ -1,0 +1,23 @@
+{
+	"folders": [
+		{
+			"path": "../../GitHub/Services"
+		},
+		{
+			"path": "../app"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../node_modules"
+		},
+		{
+			"path": "../public"
+		},
+		{
+			"path": "../scripts"
+		}
+	],
+	"settings": {}
+}
